@@ -23,4 +23,4 @@ if __name__ == "__main__":
     #Demo:
     example = [10, 4, 7, 1, 3, 6]
     sorted = insertion_sort(example)
-    print(insertion_sort(example))
+    print(sorted)
