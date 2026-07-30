@@ -1,0 +1,21 @@
+Law 1 : Everytime the computer reads or writes to memory it takes time.
+
+(containers)
+Tools: lists, queues, stacks, sets, maps heaps
+
+1. Definition
+    Lists
+    - Ordered objects (index)
+    - Programmer *controls* the order
+
+2. Operations
+    Lists
+    - size() - returns the size (int) or number of elements in the list
+    - get(i) - get object at index i, returns the object at the index
+    - append(o) (push_back) - adds object (o) to the end of the list
+    - remove(i) - remove the object at this index, shifts all objets up an index
+    - insert(i, o) - at what index (where) we want to put the object, shifts everything down
+    -
+
+3.When we would use them
+

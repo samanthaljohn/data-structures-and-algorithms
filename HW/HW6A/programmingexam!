@@ -1,0 +1,20 @@
+six questions on the exam, the first five ask us to write functions,
+the last one asks us to tell what the function is doing
+
+1. breadth first traversal of a tree, print out data level by level. use a queue.
+it initially calls the function on the root node.
+2.
+3.
+4. some sort of maze solver!
+5.
+
+6.
+
+tools           operations      implementations
+
+lists           ##              vector, linked list
+stacks          ##              (limited access lists) vectors, linked lists
+queues          ##              (limited access lists) vectors, linked lists
+sets            ##              binary search tree, avl tree --> ordered
+maps            ##
+priority queues ##
