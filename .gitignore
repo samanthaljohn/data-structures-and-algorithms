@@ -1,0 +1,20 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Build artifacts / compiled binaries
+cmake-build-*/
+build/
+*.o
+*.out
+*.exe
+a.out
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db

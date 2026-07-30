@@ -1,8 +1,0 @@
-this is the input
-for my file
-it has 10 lines
-they are supposed to be printed
-i hope it works
-i will also try to see
-if i can get it to work
-with less than 10
